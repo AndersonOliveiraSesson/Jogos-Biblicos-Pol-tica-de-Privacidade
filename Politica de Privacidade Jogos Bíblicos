@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Jogos Bíblicos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .last-update {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidade</h1>
+        <p class="last-update"><strong>Última atualização:</strong> 16 de março de 2026</p>
+
+        <h2>1. Introdução</h2>
+        <p>
+            A privacidade e a proteção de seus dados pessoais são extremamente importantes para nós. 
+            Esta Política de Privacidade explica como o aplicativo <strong>"Jogos Bíblicos"</strong> 
+            coleta, usa e protege suas informações.
+        </p>
+
+        <h2>2. Informações Coletadas</h2>
+        <p>O aplicativo "Jogos Bíblicos" coleta as seguintes informações:</p>
+        <ul>
+            <li><strong>Dados de Uso:</strong> Informações sobre como você usa o aplicativo (pontuações, progresso nos jogos)</li>
+            <li><strong>Dados de Publicidade:</strong> Identificadores e dados para exibição de anúncios (através do Google AdMob)</li>
+            <li><strong>Informações do Dispositivo:</strong> Tipo de dispositivo, versão do SO, ID único do dispositivo</li>
+            <li><strong>Dados de Localização:</strong> Aproximadamente (país/região) para fins de publicidade direcionada</li>
+        </ul>
+
+        <h2>3. Como Usamos Suas Informações</h2>
+        <p>Usamos as informações coletadas para:</p>
+        <ul>
+            <li>Melhorar a experiência do usuário no aplicativo</li>
+            <li>Exibir anúncios personalizados relevantes (através do Google AdMob)</li>
+            <li>Analisar estatísticas de uso do aplicativo</li>
+            <li>Manter e aprimorar a funcionalidade do aplicativo</li>
+            <li>Cumprir obrigações legais e regulamentares</li>
+        </ul>
+
+        <h2>4. Compartilhamento de Dados</h2>
+        <p>
+            Seus dados podem ser compartilhados com:
+        </p>
+        <ul>
+            <li><strong>Google AdMob:</strong> Para exibição de anúncios personalizados. Consulte a 
+            <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a></li>
+            <li><strong>Provedores de Serviços:</strong> Terceiros que nos ajudam a manter e operar o aplicativo</li>
+        </ul>
+        <p>
+            Não vendemos, alugamos ou compartilhamos suas informações pessoais com terceiros para fins de marketing direto.
+        </p>
+
+        <h2>5. Segurança dos Dados</h2>
+        <p>
+            Implementamos medidas de segurança técnicas e administrativas apropriadas para proteger suas 
+            informações contra acesso não autorizado, alteração, divulgação ou destruição.
+        </p>
+
+        <h2>6. Retenção de Dados</h2>
+        <p>
+            Retemos seus dados pelo tempo necessário para fornecer nossos serviços e cumprir nossas 
+            obrigações legais. Você pode solicitar a exclusão de seus dados a qualquer momento.
+        </p>
+
+        <h2>7. Direitos do Usuário</h2>
+        <p>Você tem o direito de:</p>
+        <ul>
+            <li>Acessar as informações que mantemos sobre você</li>
+            <li>Solicitar a correção de informações inexatas</li>
+            <li>Solicitar a exclusão de suas informações</li>
+            <li>Opor-se ao processamento de suas informações</li>
+        </ul>
+
+        <h2>8. Anúncios e Rastreamento</h2>
+        <p>
+            O aplicativo exibe anúncios gerenciados pelo Google AdMob. Esses anúncios podem usar 
+            tecnologia de rastreamento para fornecer anúncios relevantes. Você pode desabilitar a 
+            publicidade personalizada nas configurações de seu dispositivo Android.
+        </p>
+
+        <h2>9. Acesso de Crianças</h2>
+        <p>
+            O aplicativo "Jogos Bíblicos" é apropriado para todas as idades. Não coletamos 
+            intencionalmente informações pessoais de menores de 13 anos. Se você é pai/responsável 
+            e acredita que coletamos informações de uma criança, entre em contato conosco imediatamente.
+        </p>
+
+        <h2>10. Contato</h2>
+        <p>
+            Se você tiver dúvidas sobre esta Política de Privacidade ou sobre como tratamos seus dados, 
+            entre em contato conosco:
+        </p>
+        <ul>
+            <li><strong>Nome:</strong> Anderson de Oliveira Ruela</li>
+            <li><strong>Email:</strong> <a href="mailto:sessonoliveira@gmail.com">sessonoliveira@gmail.com</a></li>
+        </ul>
+
+        <h2>11. Alterações nesta Política</h2>
+        <p>
+            Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você sobre 
+            mudanças significativas através de uma atualização do aplicativo ou notificação via email.
+        </p>
+
+        <h2>12. Lei Aplicável</h2>
+        <p>
+            Esta Política de Privacidade é regida pelas leis da República Federativa do Brasil 
+            e pela Lei Geral de Proteção de Dados (LGPD).
+        </p>
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d; font-size: 12px; margin-top: 30px;">
+            &copy; 2026 Anderson de Oliveira Ruela. Todos os direitos reservados.
+        </p>
+    </div>
+</body>
+</html>
